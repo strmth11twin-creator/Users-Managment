@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Users-Managment</title>
+</head>
+<body>
+    <form class="form" data-form>
+        <h1 class="title">Users-App</h1>
+
+        <div class="form_container">
+            <div class="form_container--block">
+                <label for="nameID" class="block_label">Name</label>
+                <input type="text" class="block_input" name="userName" id="nameID" required minlength="2" maxlength="20">
+            </div>
+            <div class="form_container--block">
+                <label for="cityID" class="block_label">City</label>
+                <input type="text" class="block_input" name="userCity" id="cityID" required minlength="2" maxlength="20">
+            </div>
+            <div class="form_container--block">
+                <label for="emailID" class="block_label">Email</label>
+                <input type="email" class="block_input" name="userEmail" id="emailID" required>
+            </div>
+            <div class="form_container--block">
+                <label for="imagesID" class="block_label">Images</label>
+                <select name="userImages" id="imagesID" class="block_input" required>
+                    <option value="">IMAGES URL</option>
+                    <option value="https://i.ytimg.com/vi/rpJE1Ybuhj8/maxresdefault.jpg">Космодесантник</option>
+                    <option value="https://avatars.mds.yandex.net/i?id=427387905961df93ad95c7775226c2c9fdaa5c6a-5240093-images-thumbs&n=13">
+                        Космодесантник Хаоса</option>
+                    <option
+                        value="https://img.freepik.com/free-photo/cute-kitten-with-fluffy-fur-staring-playful-curious-generated-by-artificial-intelligence_188544-127456.jpg?semt=ais_hybrid">
+                        Cat 1</option>
+                    <option
+                        value="https://img.freepik.com/premium-photo/gray-british-cat-sits-railing-country-house-outdoors-frosty-winter_1048944-10983390.jpg?semt=ais_hybrid&w=740">
+                        Cat 2</option>
+                    <option value="https://vidan.com.br/wp-content/uploads/2025/08/0820-GatoObeso05-1024x512.jpg">Cat 3</option>
+                    <option value="https://avatars.mds.yandex.net/i?id=f5ba7a87e1b5846faf19f3fc1d1cbc1418bc7f90-4565487-images-thumbs&n=13">
+                        Лягуха 1</option>
+                    <option value="https://i.pinimg.com/736x/5c/80/87/5c808716dd62a9a997779c109b2367c0.jpg">Лягуха 2</option>
+                    <option
+                        value="https://i.ytimg.com/vi/MbP2rgFLnBg/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgYihMMA8=&rs=AOn4CLDnJ13jEiGR-bmj7xHVJu8rb3Hklw">
+                        Гена</option>
+                    <option
+                        value="https://irecommend.ru/sites/default/files/imagecache/copyright1/user-images/1649258/roUS4S1WBoTLm1H2PgbRlw.jpg">
+                        Чебурашка</option>
+                </select>
+            </div>
+
+            <button class="form_btn" type="submit">Create User</button>
+        </div>
+    </form>
+    <hr>
+    <div class="users-container" data-users-container></div>
+    <dialog class="user-dialog" data-user-dialog></dialog>
+</body>
+</html>
